@@ -161,7 +161,7 @@ new TypeIt("#teks1", {
 }).go();
 
 new TypeIt("#teks2", {
-  strings: ["semoga semesta selalu membahagiakan kamu bagimanapun caranya."," ", "yeyy... selamat ulang tahun mba destiiiiiii🥳🎉🎂", " ", "- Wish you all the best"," ","@fuadi"],
+  strings: ["semoga semesta selalu membahagiakan kamu bagimanapun caranya."," ", "yeyy... selamat ulang tahun mba destiiiiiii🥳🎉🎂", " ", "- Wish you all the best"," ","#dari @fuadi yang paling ganteng hahaha"],
   startDelay: 2000,
   speed: 75,
   waitUntilVisible: true
