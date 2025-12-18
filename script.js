@@ -154,14 +154,14 @@ const _slideEnam = function () {
 
 
 new TypeIt("#teks1", {
-  strings: ["hari ini sama indahnya seperti hari lainya, satu tahun terlewati dalam sekejap mata.", "namun hari ini terasa istimewa di tanggal yang sama kamu dianugrahkan untuk lahir di dunia."," ","aku doakan yang terbaik untukmu semoga hidupmu dalam ketenangan, semua harapan dan keinginanmu terwujud, Aamiin🤲." ," ", "aku harap kamu dapat menemukan kebahagiaan dalam setiap langkah perjalananmu"],
+  strings: ["hari ini sama indahnya seperti hari lainya, satu tahun terlewati dalam sekejap mata.", "namun hari ini terasa istimewa di tanggal yang sama kamu dianugrahkan untuk lahir di dunia."," ","aku doakan yang terbaik untukmu semoga hidupmu dalam ketenangan, semua harapan dan keinginanmu tercapai, Aamiin🤲." ," ", "aku harap kamu dapat menemukan kebahagiaan dalam setiap langkah perjalananmu"],
   startDelay: 4000,
   speed: 75,
   waitUntilVisible: true
 }).go();
 
 new TypeIt("#teks2", {
-  strings: ["Dengan ataupun tanpaku, semoga semesta selalu membahagiakan kamu bagimanapun caranya."," ", "yeyy... selamat ulang tahun Eka Natalia🥳🎉🎂", " ", "- Wish you all the best"," ","@fuadi"],
+  strings: ["semoga semesta selalu membahagiakan kamu bagimanapun caranya."," ", "yeyy... selamat ulang tahun mba destiiiiiii🥳🎉🎂", " ", "- Wish you all the best"," ","@fuadi"],
   startDelay: 2000,
   speed: 75,
   waitUntilVisible: true
