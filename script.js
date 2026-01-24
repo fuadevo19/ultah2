@@ -1,3 +1,4 @@
+
 // Fungsi untuk memulai musik
 function playMusic() {
   const music = document.getElementById('background-music');
@@ -154,14 +155,14 @@ const _slideEnam = function () {
 
 
 new TypeIt("#teks1", {
-  strings: ["hari ini sama indahnya seperti hari lainya, satu tahun terlewati dalam sekejap mata.", "namun hari ini terasa istimewa di tanggal yang sama kamu dianugrahkan untuk lahir di dunia."," ","aku doakan yang terbaik untukmu semoga hidupmu dalam ketenangan, semua harapan dan keinginanmu tercapai, Aamiin🤲." ," ", "aku harap kamu dapat menemukan kebahagiaan dalam setiap langkah perjalananmu"],
+  strings: ["hari ini sama indahnya seperti hari lainya, satu tahun terlewati dalam sekejap mata.", "namun hari ini terasa istimewa di tanggal yang sama kamu dianugrahkan untuk lahir di dunia."," ","doa yang terbaik untukmu semoga hidupmu dalam ketenangan, harapan dan keinginanmu tercapai semua, Aamiin🤲." ," ", "aku harap kamu dapat menemukan kebahagiaan dalam setiap langkah perjalananmu"],
   startDelay: 4000,
   speed: 75,
   waitUntilVisible: true
 }).go();
 
 new TypeIt("#teks2", {
-  strings: ["semoga semesta selalu membahagiakan kamu bagimanapun caranya."," ", "yeyy... selamat ulang tahun mba destiiiiiii🥳🎉🎂", " ", "- Wish you all the best"," ","#dari @fuadi yang paling ganteng hahaha"],
+  strings: ["semoga semesta selalu membahagiakan kamu bagimanapun caranya."," ", "yeyy... selamat ulang tahun zahraa cantikk", " ", "- Wish you all the best"," ","#dari @fuadi yang paling ganteng hahaha"],
   startDelay: 2000,
   speed: 75,
   waitUntilVisible: true
