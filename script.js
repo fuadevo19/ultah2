@@ -16,7 +16,7 @@ const second = 1000,
   minute = second * 60,
   hour = minute * 60,
   day = hour * 24;
-let countDown = new Date('Jan 25, 2026 00:00:00').getTime(),
+let countDown = new Date('Feb 25, 2026 00:00:00').getTime();
   x = setInterval(function () {
     let now = new Date().getTime(),
       distance = countDown - now;
@@ -155,14 +155,14 @@ const _slideEnam = function () {
 
 
 new TypeIt("#teks1", {
-  strings: ["hari ini sama indahnya seperti hari lainya, satu tahun terlewati dalam sekejap mata.", "namun hari ini terasa istimewa di tanggal yang sama kamu dianugrahkan untuk lahir di dunia."," ","doa yang terbaik untukmu semoga hidupmu dalam ketenangan, harapan dan keinginanmu tercapai semua, Aamiin🤲." ," ", "aku harap kamu dapat menemukan kebahagiaan dalam setiap langkah perjalananmu"],
+  strings: ["hari ini sama indahnya seperti hari lainya, satu tahun terlewati dalam sekejap mata.", "namun hari ini terasa istimewa di tanggal yang sama kamu dianugrahkan untuk lahir di dunia."," ","doa yang terbaik untukmu semoga hidupmu dalam ketenangan, harapan dan keinginanmu tercapai semuanya, Aamiin🤲." ," ", "aku harap kamu dapat menemukan kebahagiaan dalam setiap langkah perjalananmu"],
   startDelay: 4000,
   speed: 75,
   waitUntilVisible: true
 }).go();
 
 new TypeIt("#teks2", {
-  strings: ["semoga semesta selalu membahagiakan kamu bagimanapun caranya."," ", "yeyy... selamat ulang tahun zahraa cantikk 🎉🥳", " ", "- Wish you all the best"," ","#dari @fuadi yang paling ganteng hahaha"],
+  strings: ["semoga semesta selalu membahagiakan kamu bagimanapun caranya."," ", "yeyy... selamat ulang tahun cah ayuuu zahraa 🤭🎉🥳", " ", "- Wish you all the best"," ","#dari @fuadi yang paling ganteng hahaha"],
   startDelay: 2000,
   speed: 75,
   waitUntilVisible: true
